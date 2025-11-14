@@ -1,1 +1,1 @@
-"# Arbitrage Bot"
+# Farbitage Arbitrage Bot
